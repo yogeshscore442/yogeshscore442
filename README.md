@@ -1,11 +1,11 @@
 
-<!-- ANIMATED HEADER -->
+<!-- HEADER -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:123A55,100:00B4D8&height=210&section=header&text=YOGESH%20M%20S&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=CYBERSECURITY%20%7C%20DETECT%20%7C%20INVESTIGATE%20%7C%20DEFEND&descAlignY=60&descSize=15" alt="Cybersecurity Banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:123A55,100:00B4D8&height=210&section=header&text=YOGESH%20M%20S&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=CYBERSECURITY%20%7C%20DETECT%20%7C%20INVESTIGATE%20%7C%20DEFEND&descAlignY=60&descSize=15"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=1000&color=0891B2&center=true&vCenter=true&width=750&height=65&lines=Cybersecurity+Engineering+Student;Aspiring+SOC+Analyst;Threat+Hunting+%26+Detection+Engineering;Blue+Team+%26+Security+Automation;Building+Tools+to+Defend+Systems" alt="Animated Introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=1000&color=0891B2&center=true&vCenter=true&width=750&height=65&lines=Cybersecurity+Engineering+Student;Aspiring+SOC+Analyst;Threat+Hunting+%26+Detection+Engineering;Blue+Team+%26+Security+Automation;Building+Tools+to+Defend+Systems"/>
 
 <p>
 <img src="https://img.shields.io/badge/FOCUS-SOC%20OPERATIONS-00B4D8?style=for-the-badge&labelColor=0B1120"/>
@@ -36,7 +36,7 @@
 
 I'm a final-year Cybersecurity Engineering student focused on Security Operations, Threat Detection, Incident Investigation and Security Automation.
 
-I enjoy building practical cybersecurity solutions, investigating suspicious activities and exploring modern defensive and offensive security techniques.
+I enjoy building practical cybersecurity solutions, investigating suspicious activities, and exploring modern defensive and offensive security techniques.
 
 🔭 **Currently Exploring:** Detection Engineering & SOC Automation
 
@@ -66,7 +66,7 @@ I enjoy building practical cybersecurity solutions, investigating suspicious act
 </tr>
 </table>
 
-<!-- FIXED SECURITY OPERATIONS DASHBOARD -->
+<!-- FIXED ANIMATED SECURITY DASHBOARD -->
 
 <h2 align="center">🖥️ Security Operations Dashboard</h2>
 
@@ -74,74 +74,9 @@ I enjoy building practical cybersecurity solutions, investigating suspicious act
 A visual overview of my cybersecurity focus, research interests and development journey.
 </p>
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=1000&color=0891B2&center=true&vCenter=true&width=700&lines=SECURITY+OPERATIONS+%2F%2F+PROFILE;DETECT+%7C+INVESTIGATE+%7C+DEFEND;CONTINUOUS+LEARNING+%3A+ACTIVE" alt="Security Dashboard Animation"/>
-
-</div>
-
-<table align="center" width="100%">
-<tr>
-<td align="center" width="25%">
-<h1>06</h1>
-<b>Featured Projects</b>
-</td>
-<td align="center" width="25%">
-<h1>SOC</h1>
-<b>Primary Domain</b>
-</td>
-<td align="center" width="25%">
-<h1>PQC</h1>
-<b>Research Focus</b>
-</td>
-<td align="center" width="25%">
-<h1>OPEN</h1>
-<b>Career Status</b>
-</td>
-</tr>
-</table>
-
-<table align="center" width="100%">
-<tr>
-<th>Security Modules</th>
-<th>Focus Area</th>
-</tr>
-<tr>
-<td>🛡️ Threat Detection & Hunting</td>
-<td>Blue Team</td>
-</tr>
-<tr>
-<td>🔍 Incident Investigation</td>
-<td>Security Operations</td>
-</tr>
-<tr>
-<td>⚙️ Security Automation</td>
-<td>Python & APIs</td>
-</tr>
-<tr>
-<td>🔐 Post-Quantum Cryptography</td>
-<td>Secure Communication</td>
-</tr>
-<tr>
-<td>🌐 Vulnerability Assessment</td>
-<td>Web & Network Security</td>
-</tr>
-<tr>
-<td>🧪 Digital Forensics</td>
-<td>Evidence Analysis</td>
-</tr>
-</table>
-
 <p align="center">
-<img src="https://img.shields.io/badge/LEARNING-ACTIVE-00C896?style=for-the-badge&labelColor=0B1120"/>
-<img src="https://img.shields.io/badge/RESEARCH-CYBERSECURITY-0891B2?style=for-the-badge&labelColor=0B1120"/>
+<img src="https://raw.githubusercontent.com/yogeshscore442/yogeshscore442/main/assets/security-dashboard.svg" width="100%" alt="Animated Cybersecurity Dashboard"/>
 </p>
-
-<div align="center">
-
-<code>yogesh@security:~$ detect --investigate --defend</code>
-
-</div>
 
 <br/>
 
@@ -481,7 +416,7 @@ Open to cybersecurity opportunities, professional networking and security resear
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=0891B2&center=true&vCenter=true&width=650&lines=Let's+Connect+and+Collaborate;Build.+Secure.+Innovate.;Open+to+Cybersecurity+Opportunities" alt="Connect Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=0891B2&center=true&vCenter=true&width=650&lines=Let's+Connect+and+Collaborate;Build.+Secure.+Innovate.;Open+to+Cybersecurity+Opportunities"/>
 
 <p>
 <a href="https://www.linkedin.com/in/yogesh-m-s-544374294/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -492,7 +427,7 @@ Open to cybersecurity opportunities, professional networking and security resear
 
 <h3>👁️ Profile Visitors</h3>
 
-<img src="https://komarev.com/ghpvc/?username=yogeshscore442&label=PROFILE+VIEWS&color=0891B2&style=for-the-badge" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=yogeshscore442&label=PROFILE+VIEWS&color=0891B2&style=for-the-badge"/>
 
 <br/><br/>
 
@@ -500,6 +435,6 @@ Open to cybersecurity opportunities, professional networking and security resear
 
 </div>
 
-<!-- ANIMATED FOOTER -->
+<!-- FOOTER -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:123A55,100:00B4D8&height=120&section=footer&animation=fadeIn" alt="Animated Footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:123A55,100:00B4D8&height=120&section=footer&animation=fadeIn"/>
