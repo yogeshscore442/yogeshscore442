@@ -26,6 +26,103 @@
 </div>
 
 
+<!-- ABOUT ME SECTION -->
+
+<h2 align="center">👨‍💻 About Me</h2>
+
+<p align="center">
+  <b>Cybersecurity Student | Aspiring SOC Analyst | Security Developer</b>
+</p>
+
+<p align="center">
+I'm <b>Yogesh M S</b>, a final-year Cybersecurity Engineering student passionate about building practical security solutions, investigating threats, and automating security operations.
+</p>
+
+<p align="center">
+My interests include <b>Security Operations, Threat Hunting, Detection Engineering, Web Application Security, and Security Automation.</b>
+</p>
+
+<table align="center">
+<tr>
+<td>
+
+🔭 **Currently Working On:** Threat Hunting & Security Automation
+
+🛡️ **Security Focus:** SOC Operations, Incident Investigation & Blue Team
+
+🔍 **Hands-on Experience:** SIEM Analysis, Log Investigation & Web Security Testing
+
+🐍 **Development:** Python-based Cybersecurity Tools
+
+🎯 **Career Goal:** SOC Analyst / Cybersecurity Analyst
+
+🚀 **Explore My Work:** [Cybersecurity Portfolio](https://yogesh-ms-portfolio.pages.dev/)
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- PORTFOLIO SHOWCASE -->
+
+<h2 align="center">🌐 Explore My Cybersecurity Portfolio</h2>
+
+<p align="center">
+A collection of my cybersecurity projects, practical security research, detection engineering work, and development experience.
+</p>
+
+<div align="center">
+
+<a href="https://yogesh-ms-portfolio.pages.dev/">
+<img src="https://img.shields.io/badge/🌐_EXPLORE_MY_PORTFOLIO-00B4D8?style=for-the-badge&labelColor=0B1120" alt="Explore Portfolio"/>
+</a>
+
+<a href="https://github.com/yogeshscore442?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_GITHUB_PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Projects"/>
+</a>
+
+</div>
+
+<br/>
+
+<h3 align="center">🚀 What I Build</h3>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🛡️ Threat Detection
+Threat hunting, detection rules, security event analysis, and investigation workflows.
+
+</td>
+<td width="50%" valign="top">
+
+### 🔍 Phishing Investigation
+Email security analysis, IOC extraction, threat intelligence enrichment, and investigation reports.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚙️ Security Automation
+Python-based tools designed to simplify repetitive security analysis and investigation tasks.
+
+</td>
+<td width="50%" valign="top">
+
+### 🌐 Web & Network Security
+Web application security testing, network traffic analysis, and defensive security experiments.
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+---
+
 <!-- SKILLS & TOOLS SECTION -->
 
 <h2 align="center">⚡ Technical Arsenal</h2>
