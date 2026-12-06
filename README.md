@@ -66,7 +66,7 @@ I enjoy building practical cybersecurity solutions, investigating suspicious act
 </tr>
 </table>
 
-<!-- FIXED ANIMATED SECURITY DASHBOARD -->
+<!-- UPDATED ANIMATED SECURITY DASHBOARD -->
 
 <h2 align="center">🖥️ Security Operations Dashboard</h2>
 
@@ -74,9 +74,9 @@ I enjoy building practical cybersecurity solutions, investigating suspicious act
 A visual overview of my cybersecurity focus, research interests and development journey.
 </p>
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/yogeshscore442/yogeshscore442/main/assets/security-dashboard.svg" width="100%" alt="Animated Cybersecurity Dashboard"/>
-</p>
+<div align="center">
+<img src="https://raw.githubusercontent.com/yogeshscore442/yogeshscore442/main/assets/security-dashboard.svg?v=2" width="100%" alt="Animated Cybersecurity Dashboard"/>
+</div>
 
 <br/>
 
