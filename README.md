@@ -65,6 +65,38 @@ My interests include <b>Security Operations, Threat Hunting, Detection Engineeri
 
 <br/>
 
+<!-- SECURITY TERMINAL -->
+
+<h2 align="center">💻 Security Terminal</h2>
+
+```bash
+yogesh@security:~$ whoami
+Yogesh M S | Cybersecurity Engineer in Training
+
+yogesh@security:~$ cat security_profile.json
+{
+    "name"     : "Yogesh M S",
+    "focus"    : "Security Operations",
+    "domain"   : "Blue Team & VAPT",
+    "interests": [
+        "Threat Hunting",
+        "Detection Engineering",
+        "Incident Response",
+        "Security Automation",
+        "Post-Quantum Cryptography"
+    ],
+    "mission"  : "Detect. Investigate. Defend.",
+    "status"   : "Open to Opportunities"
+}
+
+yogesh@security:~$ systemctl status learning
+● ACTIVE (Continuous Learning)
+
+yogesh@security:~$ _
+```
+
+<br/>
+
 <!-- PORTFOLIO SHOWCASE -->
 
 <h2 align="center">🌐 Explore My Cybersecurity Portfolio</h2>
@@ -377,6 +409,22 @@ Tracking my development journey, open-source activity, and continuous learning i
 
 <p align="center">
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yogeshscore442&theme=react-dark&hide_border=true&area=true" alt="Contribution Graph"/>
+</p>
+
+<br/>
+
+---
+
+<!-- GITHUB ACHIEVEMENTS -->
+
+<h2 align="center">🏆 GitHub Achievements</h2>
+
+<p align="center">
+Milestones reflecting my development journey and GitHub activity.
+</p>
+
+<p align="center">
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=yogeshscore442&theme=algolia&no-frame=true&no-bg=true&margin-w=10&column=6" alt="GitHub Achievements"/>
 </p>
 
 <br/>
