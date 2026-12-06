@@ -1,46 +1,112 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
-  <defs>
-    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
-      <path d="M30 0H0V30" fill="none" stroke="#16352e" stroke-width="0.7"/>
-    </pattern>
-  </defs>
 
-  <rect width="900" height="300" rx="15" fill="#080f17"/>
-  <rect width="900" height="300" rx="15" fill="url(#grid)"/>
-  <rect x="2" y="2" width="896" height="296" rx="15" fill="none" stroke="#00ff9d"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="410" viewBox="0 0 900 410">
 
-  <g font-family="monospace">
-    <text x="30" y="42" fill="#00ff9d" font-size="23" font-weight="bold">CYBER SECURITY DASHBOARD</text>
+<defs>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+    <path d="M30 0H0V30" fill="none" stroke="#173047" stroke-width=".5"/>
+  </pattern>
+</defs>
 
-    <circle cx="720" cy="35" r="5" fill="#00ff9d"/>
-    <text x="735" y="40" fill="#00ff9d" font-size="13">LEARNING MODE</text>
+<rect width="900" height="410" rx="15" fill="#080F1C"/>
+<rect width="900" height="410" rx="15" fill="url(#grid)"/>
+<rect x="12" y="12" width="876" height="386" rx="10" fill="none" stroke="#23445B"/>
 
-    <text x="30" y="85" fill="#ffffff" font-size="25" font-weight="bold">YOGESH M S</text>
-    <text x="30" y="110" fill="#8b949e" font-size="14">SOC Analyst Aspirant | Cybersecurity Student</text>
+<g font-family="monospace">
 
-    <g fill="#101c26" stroke="#24564a">
-      <rect x="30" y="135" width="260" height="100" rx="8"/>
-      <rect x="320" y="135" width="260" height="100" rx="8"/>
-      <rect x="610" y="135" width="260" height="100" rx="8"/>
+  <circle cx="35" cy="38" r="5" fill="#00E6A8">
+    <animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="52" y="44" fill="#00D9FF" font-size="20" font-weight="bold">YOGESH // SECURITY OPERATIONS</text>
+
+  <text x="865" y="42" text-anchor="end" fill="#00E6A8" font-size="12">PORTFOLIO MODE</text>
+
+  <path d="M30 62H870" stroke="#23445B"/>
+
+  <rect x="30" y="61" width="100" height="2" fill="#00D9FF">
+    <animate attributeName="x" values="30;770;30" dur="5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- FEATURED PROJECTS -->
+
+  <rect x="30" y="82" width="195" height="88" rx="8" fill="#101D2D" stroke="#23445B"/>
+  <text x="48" y="122" fill="#00D9FF" font-size="28" font-weight="bold">06</text>
+  <text x="48" y="148" fill="#94A3B8" font-size="12">FEATURED PROJECTS</text>
+
+  <!-- PRIMARY DOMAIN -->
+
+  <rect x="245" y="82" width="195" height="88" rx="8" fill="#101D2D" stroke="#23445B"/>
+  <text x="263" y="122" fill="#00E6A8" font-size="28" font-weight="bold">SOC</text>
+  <text x="263" y="148" fill="#94A3B8" font-size="12">PRIMARY DOMAIN</text>
+
+  <!-- RESEARCH INTEREST -->
+
+  <rect x="460" y="82" width="195" height="88" rx="8" fill="#101D2D" stroke="#23445B"/>
+  <text x="478" y="122" fill="#A78BFA" font-size="28" font-weight="bold">PQC</text>
+  <text x="478" y="148" fill="#94A3B8" font-size="12">RESEARCH INTEREST</text>
+
+  <!-- LEARNING STATUS -->
+
+  <rect x="675" y="82" width="195" height="88" rx="8" fill="#101D2D" stroke="#23445B"/>
+  <text x="693" y="122" fill="#00E6A8" font-size="28" font-weight="bold">ACTIVE</text>
+  <text x="693" y="148" fill="#94A3B8" font-size="12">LEARNING STATUS</text>
+
+  <!-- SECURITY MODULES -->
+
+  <text x="35" y="202" fill="#00D9FF" font-size="14">SECURITY MODULES</text>
+
+  <circle cx="40" cy="229" r="4" fill="#00E6A8"/>
+  <text x="55" y="234" fill="#D5E5F5" font-size="14">Threat Detection &amp; Hunting</text>
+
+  <circle cx="40" cy="259" r="4" fill="#00E6A8"/>
+  <text x="55" y="264" fill="#D5E5F5" font-size="14">Incident Investigation</text>
+
+  <circle cx="40" cy="289" r="4" fill="#00E6A8"/>
+  <text x="55" y="294" fill="#D5E5F5" font-size="14">Security Automation</text>
+
+  <circle cx="40" cy="319" r="4" fill="#00E6A8"/>
+  <text x="55" y="324" fill="#D5E5F5" font-size="14">Post-Quantum Cryptography</text>
+
+  <circle cx="40" cy="349" r="4" fill="#00E6A8"/>
+  <text x="55" y="354" fill="#D5E5F5" font-size="14">Vulnerability Assessment</text>
+
+  <!-- ANIMATED RADAR -->
+
+  <g transform="translate(740 270)">
+
+    <circle r="85" fill="#061B20" stroke="#17634F"/>
+    <circle r="60" fill="none" stroke="#17634F"/>
+    <circle r="35" fill="none" stroke="#17634F"/>
+
+    <path d="M-85 0H85 M0 -85V85" stroke="#17634F"/>
+
+    <g>
+      <path d="M0 0L0 -85A85 85 0 0 1 74 -42Z" fill="#00E6A8" opacity=".2"/>
+      <path d="M0 0L74 -42" stroke="#00E6A8" stroke-width="2"/>
+
+      <animateTransform attributeName="transform"
+        type="rotate"
+        from="0"
+        to="360"
+        dur="4s"
+        repeatCount="indefinite"/>
     </g>
 
-    <g fill="#00ff9d" font-size="16" font-weight="bold">
-      <text x="50" y="163">BLUE TEAM</text>
-      <text x="340" y="163">WEB SECURITY</text>
-      <text x="630" y="163">THREAT ANALYSIS</text>
-    </g>
+    <circle cx="25" cy="-40" r="4" fill="#00E6A8">
+      <animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/>
+    </circle>
 
-    <g fill="#c9d1d9" font-size="13">
-      <text x="50" y="190">Splunk | Sysmon</text>
-      <text x="50" y="212">SIEM | Alert Triage</text>
-
-      <text x="340" y="190">Burp Suite | OWASP</text>
-      <text x="340" y="212">Vulnerability Testing</text>
-
-      <text x="630" y="190">IOC | MITRE ATT&amp;CK</text>
-      <text x="630" y="212">Phishing Investigation</text>
-    </g>
-
-    <text x="450" y="274" text-anchor="middle" fill="#00ff9d" font-size="14">DETECT • ANALYZE • DEFEND</text>
   </g>
+
+  <!-- TERMINAL FOOTER -->
+
+  <rect x="30" y="370" width="840" height="23" rx="4" fill="#142536"/>
+
+  <text x="42" y="386" fill="#00D9FF" font-size="12">yogesh@security:~$ detect --investigate --defend</text>
+
+  <rect x="388" y="375" width="7" height="13" fill="#00D9FF">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+
+</g>
 </svg>
