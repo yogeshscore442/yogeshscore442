@@ -1,61 +1,26 @@
 
 <div align="center">
 
-# Hi, I'm Yogesh M S 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:123A55,100:00B4D8&height=190&section=header&text=YOGESH%20M%20S&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=CYBERSECURITY%20%7C%20BLUE%20TEAM%20%7C%20DEVELOPER&descAlignY=58&descSize=15" width="100%" alt="Yogesh M S cybersecurity banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=SOC+Analyst+%7C+Cybersecurity+Engineer;Threat+Hunter+%7C+Detection+Engineering;Blue+Team+%7C+Security+Automation" alt="Animated introduction" />
+### `> whoami`
 
-### Defend • Detect • Investigate • Automate
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Aspiring+SOC+Analyst;Threat+Hunting+%26+Detection+Engineering;Cybersecurity+%26+Security+Automation;Building+Tools+to+Defend+Systems" alt="Animated cybersecurity introduction"/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00D9FF?style=for-the-badge)](https://yogesh-ms-portfolio.pages.dev/)
+<br/>
 
-</div>
+<img src="https://img.shields.io/badge/FOCUS-SOC%20OPERATIONS-00B4D8?style=for-the-badge&labelColor=0B1120"/>
+<img src="https://img.shields.io/badge/DOMAIN-BLUE%20TEAM-00C896?style=for-the-badge&labelColor=0B1120"/>
+<img src="https://img.shields.io/badge/INTEREST-THREAT%20HUNTING-8B5CF6?style=for-the-badge&labelColor=0B1120"/>
 
----
+<br/><br/>
 
-### 🛡️ About Me
+<a href="https://yogesh-ms-portfolio.pages.dev/">
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-00B4D8?style=for-the-badge&logo=cloudflare&logoColor=white"/>
+</a>
 
-I'm Yogesh M S, a cybersecurity enthusiast focused on SOC operations, threat hunting, incident investigation, and security automation.
-
-- 🔍 Working with Windows, Sysmon and SIEM telemetry
-- 🛡️ Building detection and investigation tools
-- 🐍 Automating security workflows with Python
-- 🎯 Focused on SOC Analyst and Blue Team roles
-
-### ⚡ Technical Skills
-
-**Security:** Splunk • Wazuh • Sysmon • Wireshark • Burp Suite
-
-**Detection:** Sigma • MITRE ATT&CK • Threat Hunting • IOC Analysis
-
-**Development:** Python • FastAPI • Linux • Git • SQL
-
-### 🚀 Featured Projects
-
-| Project | Focus |
-|---|---|
-| [ThreatHunt-X](https://github.com/yogeshscore442/Automated-Threat-Hunting-and-Detection-Engineering) | Threat hunting and detection engineering |
-| PhishScope SOC | Phishing investigation and IOC enrichment |
-| PREVENT-X | Virtual patching and network defense |
-| SOC Investigation Lab | SIEM analysis and incident triage |
-| Linux FIM | File integrity monitoring |
-
-### 📊 GitHub Activity
-
-<div align="center">
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=yogeshscore442&theme=tokyonight)
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=yogeshscore442&theme=tokyo-night)
-
-</div>
-
----
-
-<div align="center">
-
-**Security is not a product. It's a process.**
-
-[Explore My Portfolio](https://yogesh-ms-portfolio.pages.dev/)
+<a href="https://github.com/yogeshscore442?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW%20MY%20PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
