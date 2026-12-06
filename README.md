@@ -343,7 +343,7 @@ Digital forensics toolkit supporting DVR/NVR evidence extraction, integrity veri
 
 ---
 
-<!-- GITHUB ANALYTICS SECTION -->
+<!-- GITHUB ANALYTICS -->
 
 <h2 align="center">📊 GitHub Analytics</h2>
 
@@ -353,9 +353,9 @@ Tracking my development journey, open-source activity, and continuous learning i
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=yogeshscore442&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=00D9FF&icon_color=00C896&text_color=FFFFFF&include_all_commits=true" alt="GitHub Stats"/>
+<img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=yogeshscore442&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=00D9FF&icon_color=00C896&text_color=FFFFFF" alt="GitHub Stats"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yogeshscore442&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=00D9FF&text_color=FFFFFF" alt="Top Languages"/>
+<img width="49%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=yogeshscore442&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=00D9FF&text_color=FFFFFF" alt="Top Languages"/>
 
 </div>
 
@@ -376,7 +376,27 @@ Tracking my development journey, open-source activity, and continuous learning i
 <h3 align="center">📈 Contribution Activity</h3>
 
 <p align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yogeshscore442&bg_color=0B1120&color=00D9FF&line=00C896&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yogeshscore442&theme=react-dark&hide_border=true&area=true" alt="Contribution Graph"/>
+</p>
+
+<br/>
+
+---
+
+<!-- CONTRIBUTION SNAKE -->
+
+<h2 align="center">🐍 Contribution Snake</h2>
+
+<p align="center">
+Every contribution is a step toward building a more secure digital world.
+</p>
+
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yogeshscore442/yogeshscore442/output/github-snake-dark.svg"/>
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yogeshscore442/yogeshscore442/output/github-snake.svg"/>
+<img width="100%" alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/yogeshscore442/yogeshscore442/output/github-snake.svg"/>
+</picture>
 </p>
 
 <br/>
