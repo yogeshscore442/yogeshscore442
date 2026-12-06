@@ -24,3 +24,67 @@
 </a>
 
 </div>
+
+
+<!-- SKILLS & TOOLS SECTION -->
+
+<h2 align="center">⚡ Technical Arsenal</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SECURITY-OPERATIONS-00B4D8?style=for-the-badge&labelColor=0B1120"/>
+  <img src="https://img.shields.io/badge/THREAT-DETECTION-00C896?style=for-the-badge&labelColor=0B1120"/>
+  <img src="https://img.shields.io/badge/SECURITY-AUTOMATION-8B5CF6?style=for-the-badge&labelColor=0B1120"/>
+</p>
+
+<h3 align="center">🛡️ SOC & SIEM</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Wazuh-005571?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Sysmon-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
+</p>
+
+<h3 align="center">🔍 Network Security & Pentesting</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Nmap-1679A7?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/SQLmap-B22222?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Gobuster-00A98F?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Nikto-6D28D9?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/tcpdump-333333?style=for-the-badge"/>
+</p>
+
+<h3 align="center">🧪 Threat Intelligence & Detection</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/MITRE_ATT%26CK-ED1C24?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Sigma_Rules-6C3FC5?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/VirusTotal-394EFF?style=for-the-badge&logo=virustotal&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AbuseIPDB-1F2937?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Windows_Event_Viewer-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
+</p>
+
+<h3 align="center">💻 Programming & Scripting</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,bash,powershell,html,css&theme=dark"/>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge"/>
+</p>
+
+<h3 align="center">🐧 Platforms & Development</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=kali,ubuntu,windows,git,github,docker,fastapi&theme=dark"/>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white"/>
+</p>
+
+<br/>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2&section=footer" width="85%"/>
+</div>
