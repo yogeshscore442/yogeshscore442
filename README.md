@@ -1,11 +1,11 @@
 
-<!-- ANIMATED HEADER -->
+<!-- HEADER -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:123A55,100:00B4D8&height=210&section=header&text=YOGESH%20M%20S&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=CYBERSECURITY%20%7C%20DETECT%20%7C%20INVESTIGATE%20%7C%20DEFEND&descAlignY=60&descSize=15" alt="Cybersecurity Banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:123A55,100:00B4D8&height=210&section=header&text=YOGESH%20M%20S&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=CYBERSECURITY%20%7C%20DETECT%20%7C%20INVESTIGATE%20%7C%20DEFEND&descAlignY=60&descSize=15"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=1000&color=0891B2&center=true&vCenter=true&width=750&height=65&lines=Cybersecurity+Engineering+Student;Aspiring+SOC+Analyst;Threat+Hunting+%26+Detection+Engineering;Blue+Team+%26+Security+Automation;Building+Tools+to+Defend+Systems" alt="Animated Introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=1000&color=0891B2&center=true&vCenter=true&width=750&height=65&lines=Cybersecurity+Engineering+Student;Aspiring+SOC+Analyst;Threat+Hunting+%26+Detection+Engineering;Blue+Team+%26+Security+Automation;Building+Tools+to+Defend+Systems"/>
 
 <p>
 <img src="https://img.shields.io/badge/FOCUS-SOC%20OPERATIONS-00B4D8?style=for-the-badge&labelColor=0B1120"/>
@@ -20,7 +20,7 @@
 <a href="https://github.com/yogeshscore442?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Divider"/>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
 
 </div>
 
@@ -38,25 +38,22 @@ I'm a final-year Cybersecurity Engineering student focused on Security Operation
 
 I enjoy building practical cybersecurity solutions, investigating suspicious activities, and exploring modern defensive and offensive security techniques.
 
-<p>
+🔭 **Currently Exploring:** Detection Engineering & SOC Automation
 
-🔭 <b>Currently Exploring:</b> Detection Engineering & SOC Automation
+🛡️ **Primary Focus:** Security Operations & Blue Team
 
-🛡️ <b>Primary Focus:</b> Security Operations & Blue Team
+🔍 **Interests:** Threat Hunting, VAPT & Digital Forensics
 
-🔍 <b>Interests:</b> Threat Hunting, VAPT & Digital Forensics
+🔐 **Research Interest:** Post-Quantum Cryptography
 
-🔐 <b>Research Interest:</b> Post-Quantum Cryptography
+⚙️ **Development:** Python-based Security Tools
 
-⚙️ <b>Development:</b> Python-based Security Tools
-
-🎯 <b>Career Goal:</b> SOC Analyst / Cybersecurity Analyst
-
-</p>
+🎯 **Career Goal:** SOC Analyst / Cybersecurity Analyst
 
 <img src="https://img.shields.io/badge/STATUS-OPEN_TO_OPPORTUNITIES-00C896?style=for-the-badge&labelColor=0B1120"/>
 
 </td>
+
 <td width="35%" align="center" valign="middle">
 
 <img width="100%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer Animation"/>
@@ -69,7 +66,7 @@ I enjoy building practical cybersecurity solutions, investigating suspicious act
 </tr>
 </table>
 
-<!-- ANIMATED SECURITY DASHBOARD -->
+<!-- FIXED ANIMATED SECURITY DASHBOARD -->
 
 <h2 align="center">🖥️ Security Operations Dashboard</h2>
 
@@ -77,16 +74,14 @@ I enjoy building practical cybersecurity solutions, investigating suspicious act
 A visual overview of my cybersecurity focus, research interests and development journey.
 </p>
 
-<div align="center">
-
-<img src="./assets/security-dashboard.svg" width="100%" alt="Animated Cybersecurity Dashboard"/>
-
-</div>
+<p align="center">
+<img src="https://raw.githubusercontent.com/yogeshscore442/yogeshscore442/main/assets/security-dashboard.svg" width="100%" alt="Animated Cybersecurity Dashboard"/>
+</p>
 
 <br/>
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Divider"/>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
 </div>
 
 <!-- SECURITY DOMAINS -->
@@ -110,6 +105,7 @@ Phishing analysis, IOC extraction, email forensics, threat intelligence enrichme
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
@@ -126,6 +122,7 @@ Web application security testing, network analysis, vulnerability identification
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
@@ -145,7 +142,7 @@ Evidence extraction, integrity verification and structured forensic investigatio
 </table>
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Divider"/>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
 </div>
 
 <!-- FEATURED PROJECTS -->
@@ -283,7 +280,7 @@ Building practical security solutions across detection engineering, cryptography
 </p>
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Divider"/>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
 </div>
 
 <!-- TECHNICAL ARSENAL -->
@@ -360,7 +357,7 @@ Building practical security solutions across detection engineering, cryptography
 </p>
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Divider"/>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
 </div>
 
 <!-- GITHUB ANALYTICS -->
@@ -396,15 +393,17 @@ Every contribution is a step toward building a more secure digital world.
 </p>
 
 <div align="center">
+
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yogeshscore442/yogeshscore442/output/github-snake-dark.svg"/>
 <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yogeshscore442/yogeshscore442/output/github-snake.svg"/>
 <img width="100%" src="https://raw.githubusercontent.com/yogeshscore442/yogeshscore442/output/github-snake.svg" alt="Contribution Snake"/>
 </picture>
+
 </div>
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Divider"/>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
 </div>
 
 <!-- CONNECT WITH ME -->
@@ -417,7 +416,7 @@ Open to cybersecurity opportunities, professional networking and security resear
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=0891B2&center=true&vCenter=true&width=650&lines=Let's+Connect+and+Collaborate;Build.+Secure.+Innovate.;Open+to+Cybersecurity+Opportunities" alt="Connect Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=0891B2&center=true&vCenter=true&width=650&lines=Let's+Connect+and+Collaborate;Build.+Secure.+Innovate.;Open+to+Cybersecurity+Opportunities"/>
 
 <p>
 <a href="https://www.linkedin.com/in/yogesh-m-s-544374294/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -426,11 +425,9 @@ Open to cybersecurity opportunities, professional networking and security resear
 <a href="https://yogesh-ms-portfolio.pages.dev/"><img src="https://img.shields.io/badge/PORTFOLIO-0891B2?style=for-the-badge&logo=cloudflare&logoColor=white"/></a>
 </p>
 
-<!-- PROFILE VISITORS -->
-
 <h3>👁️ Profile Visitors</h3>
 
-<img src="https://komarev.com/ghpvc/?username=yogeshscore442&label=PROFILE+VIEWS&color=0891B2&style=for-the-badge" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=yogeshscore442&label=PROFILE+VIEWS&color=0891B2&style=for-the-badge"/>
 
 <br/><br/>
 
@@ -438,6 +435,6 @@ Open to cybersecurity opportunities, professional networking and security resear
 
 </div>
 
-<!-- ANIMATED FOOTER -->
+<!-- FOOTER -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:123A55,100:00B4D8&height=120&section=footer&animation=fadeIn" alt="Footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:123A55,100:00B4D8&height=120&section=footer&animation=fadeIn"/>
