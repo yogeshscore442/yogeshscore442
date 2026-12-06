@@ -69,6 +69,26 @@ I enjoy building practical cybersecurity solutions, investigating suspicious act
 </tr>
 </table>
 
+<!-- ANIMATED SECURITY DASHBOARD -->
+
+<h2 align="center">🖥️ Security Operations Dashboard</h2>
+
+<p align="center">
+A visual overview of my cybersecurity focus, research interests and development journey.
+</p>
+
+<div align="center">
+
+<img src="./assets/security-dashboard.svg" width="100%" alt="Animated Cybersecurity Dashboard"/>
+
+</div>
+
+<br/>
+
+<div align="center">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Divider"/>
+</div>
+
 <!-- SECURITY DOMAINS -->
 
 <h2 align="center">🛡️ What I Do</h2>
@@ -375,13 +395,13 @@ Tracking my development journey and continuous learning in cybersecurity.
 Every contribution is a step toward building a more secure digital world.
 </p>
 
-<p align="center">
+<div align="center">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yogeshscore442/yogeshscore442/output/github-snake-dark.svg"/>
 <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yogeshscore442/yogeshscore442/output/github-snake.svg"/>
 <img width="100%" src="https://raw.githubusercontent.com/yogeshscore442/yogeshscore442/output/github-snake.svg" alt="Contribution Snake"/>
 </picture>
-</p>
+</div>
 
 <div align="center">
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Divider"/>
