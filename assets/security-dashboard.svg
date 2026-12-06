@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#16352e" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+
+  <rect width="900" height="300" rx="15" fill="#080f17"/>
+  <rect width="900" height="300" rx="15" fill="url(#grid)"/>
+  <rect x="2" y="2" width="896" height="296" rx="15" fill="none" stroke="#00ff9d"/>
+
+  <g font-family="monospace">
+    <text x="30" y="42" fill="#00ff9d" font-size="23" font-weight="bold">CYBER SECURITY DASHBOARD</text>
+
+    <circle cx="720" cy="35" r="5" fill="#00ff9d"/>
+    <text x="735" y="40" fill="#00ff9d" font-size="13">LEARNING MODE</text>
+
+    <text x="30" y="85" fill="#ffffff" font-size="25" font-weight="bold">YOGESH M S</text>
+    <text x="30" y="110" fill="#8b949e" font-size="14">SOC Analyst Aspirant | Cybersecurity Student</text>
+
+    <g fill="#101c26" stroke="#24564a">
+      <rect x="30" y="135" width="260" height="100" rx="8"/>
+      <rect x="320" y="135" width="260" height="100" rx="8"/>
+      <rect x="610" y="135" width="260" height="100" rx="8"/>
+    </g>
+
+    <g fill="#00ff9d" font-size="16" font-weight="bold">
+      <text x="50" y="163">BLUE TEAM</text>
+      <text x="340" y="163">WEB SECURITY</text>
+      <text x="630" y="163">THREAT ANALYSIS</text>
+    </g>
+
+    <g fill="#c9d1d9" font-size="13">
+      <text x="50" y="190">Splunk | Sysmon</text>
+      <text x="50" y="212">SIEM | Alert Triage</text>
+
+      <text x="340" y="190">Burp Suite | OWASP</text>
+      <text x="340" y="212">Vulnerability Testing</text>
+
+      <text x="630" y="190">IOC | MITRE ATT&amp;CK</text>
+      <text x="630" y="212">Phishing Investigation</text>
+    </g>
+
+    <text x="450" y="274" text-anchor="middle" fill="#00ff9d" font-size="14">DETECT • ANALYZE • DEFEND</text>
+  </g>
+</svg>
