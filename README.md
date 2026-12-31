@@ -1,106 +1,392 @@
-<!-- header -->
+<!-- HEADER -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,55:0f3d23,100:00e676&height=170&section=header&text=YOGESH%20M%20S&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=CYBERSECURITY%20ENGINEERING%20STUDENT&descAlignY=58&descSize=12" alt="YOGESH M S"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:00E676,100:0B1120&height=200&section=header&text=YOGESH%20M%20S&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=CYBERSECURITY%20ENGINEERING%20STUDENT&descAlignY=60&descSize=14&descColor=C9D1D9"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=00E676&center=true&vCenter=true&width=680&height=45&lines=detect.+investigate.+defend.;threat+hunting+%C2%B7+incident+investigation;detection+engineering+%2B+soc+automation;post-quantum+cryptography+research;python+security+tooling" alt="Typing SVG"/>
+<img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=00E676&center=true&vCenter=true&width=750&height=65&lines=SOC+Analyst+Aspirant;Threat+Hunting+%26+Detection+Engineering;Incident+Investigation+%26+VAPT;Blue+Team+Security+Automation"/>
 
 <p>
-<img src="https://img.shields.io/badge/STATUS-OPEN_TO_WORK-00e676?style=flat-square&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/FOCUS-BLUE_TEAM-00e676?style=flat-square&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/RESEARCH-PQC-00e676?style=flat-square&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/FOCUS-SOC-00E676?style=for-the-badge&labelColor=0B1120"/>
+<img src="https://img.shields.io/badge/DOMAIN-CYBER_SECURITY-00B4D8?style=for-the-badge&labelColor=0B1120"/>
+<img src="https://img.shields.io/badge/VAPT-FF6633?style=for-the-badge&labelColor=0B1120"/>
+<img src="https://img.shields.io/badge/DETECTION-8B5CF6?style=for-the-badge&labelColor=0B1120"/>
+<img src="https://img.shields.io/badge/HUNTING-00C896?style=for-the-badge&labelColor=0B1120"/>
+<img src="https://img.shields.io/badge/INVESTIGATION-ED1C24?style=for-the-badge&labelColor=0B1120"/>
 </p>
 
 <p>
-<a href="https://yogesh-ms-portfolio.pages.dev/"><img src="https://img.shields.io/badge/PORTFOLIO-0d1117?style=for-the-badge&logo=cloudflare&logoColor=00e676" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/yogesh-m-s-544374294/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/yogeshscore442?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
-<a href="https://www.instagram.com/__y_o_g_e_s_h____/"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://yogesh-ms-portfolio.pages.dev/"><img src="https://img.shields.io/badge/PORTFOLIO-0891B2?style=for-the-badge&logo=cloudflare&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/yogesh-m-s-544374294/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.instagram.com/__y_o_g_e_s_h____/"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+<a href="https://github.com/yogeshscore442?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
 
 </div>
 
----
+<!-- ABOUT ME -->
 
-## ./about
+<p align="center">
+<strong>👨‍💻 ABOUT ME</strong>
+</p>
 
-```bash
-yogesh@soc:~$ whoami
-yogesh-m-s · final-year cybersecurity engineering student
+<hr/>
 
-yogesh@soc:~$ cat focus.txt
-security operations · threat detection · incident investigation · automation
+<p align="center">
+<img width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer Animation"/>
+</p>
 
-yogesh@soc:~$ ls ./research/
-post_quantum_cryptography/
+<p align="center">
+<strong>Hi, I'm Yogesh M S 👋</strong>
+</p>
 
-yogesh@soc:~$ ./career --goal
-[OK] soc analyst / cybersecurity analyst
+<p align="center">
+Cybersecurity Engineering Student | Aspiring SOC Analyst
+</p>
 
-yogesh@soc:~$ status --now
-[ACTIVE] detection engineering · soc automation · open to opportunities
-```
+I'm a final-year Cybersecurity Engineering student focused on Security Operations, Threat Detection, Incident Investigation and Security Automation.
 
-I'm a final-year cybersecurity engineering student who works on the defensive side — analysing security events, writing detections, investigating suspicious activity, and automating the repetitive parts with Python. Right now I'm going deep on **detection engineering** and **SOC automation**, with **post-quantum cryptography** as my research interest.
+I enjoy building practical cybersecurity solutions, investigating suspicious activities and exploring modern security technologies.
 
-## ./focus
+- 🔭 **Currently Exploring:** SOC Operations & Detection Engineering
+- 🛡️ **Primary Focus:** Security Operations & Blue Team
+- 🔍 **Interests:** Threat Hunting, VAPT & Digital Forensics
+- 🔐 **Research Interest:** Post-Quantum Cryptography
+- ⚙️ **Development:** Python-based Security Tools
+- 🎯 **Career Goal:** SOC Analyst / Cybersecurity Analyst
 
-| Area | What I do |
-|-------|-----------|
-| **Threat Detection & Hunting** | Security event analysis, Sigma detection rules, log correlation, MITRE ATT&CK mapping |
-| **Incident Investigation** | Phishing analysis, IOC extraction, email forensics, threat-intel enrichment, investigation reporting |
-| **Security Automation** | Python tooling that automates investigation and security assessment workflows |
-| **Vulnerability Assessment** | Web application security testing, network analysis, defensive security experiments |
-| **Post-Quantum Cryptography** | Quantum-resistant algorithms and secure communication architectures |
-| **Digital Forensics** | Evidence extraction, integrity verification, structured forensic workflows |
+<p align="center">
+<img src="https://img.shields.io/badge/STATUS-OPEN_TO_OPPORTUNITIES-00E676?style=for-the-badge&labelColor=0B1120"/>
+</p>
 
-## ./projects
+<p align="center">
+<strong>Detect. Investigate. Defend.</strong>
+</p>
 
-Six end-to-end security tools I've designed and built — each one solves a real SOC or defensive problem.
-
-| Project | What it does | Core |
-|---------|--------------|------|
-| [**ThreatHunt-X**](https://github.com/yogeshscore442/Automated-Threat-Hunting-and-Detection-Engineering) | Automated threat hunting & detection engineering — Windows telemetry analysis, Sigma-based detections, MITRE ATT&CK mapping, investigation reporting | `Sigma` `ATT&CK` |
-| [**QUANT · PQC**](https://github.com/yogeshscore442/PreFinal_PQC) | Post-quantum secure communication platform — hybrid X25519 + ML-KEM key exchange, ML-DSA signatures, AES-256-GCM encryption for chat, email and files | `ML-KEM` `ML-DSA` `AES-256-GCM` |
-| [**PREVENT-X**](https://github.com/yogeshscore442/Prevent-X) | Autonomous virtual patching & network defense — attack surface analysis, traffic monitoring, automated validation | `Virtual Patching` `Network Defense` |
-| [**PhishScope SOC**](https://github.com/yogeshscore442/Email_investigation_automation) | Automated email investigation — header analysis, SPF/DKIM/DMARC validation, URL and attachment inspection, threat-intel enrichment | `Email Forensics` `Threat Intel` |
-| [**Aegis-PenTest**](https://github.com/yogeshscore442/Aegis-PenTest) | Automated vulnerability & compliance platform — reconnaissance, OWASP Top 10 checks, vulnerability correlation | `VAPT` `OWASP` |
-| [**ForensicVault**](https://github.com/yogeshscore442/Multi-Vendor-DVR-NVR-Forensic-Analysis-Tool) | Multi-vendor DVR/NVR forensic analysis — evidence extraction, integrity verification, structured forensic workflows | `DFIR` `Evidence Integrity` |
-
-<div align="center">
-
-<a href="https://github.com/yogeshscore442?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-00e676?style=for-the-badge&logo=github&logoColor=0d1117" alt="Explore all projects"/></a>
-
-</div>
-
-## ./stack
-
-| Domain | Tools |
-|--------|-------|
-| **SOC & SIEM** | Splunk · Wazuh · Microsoft Sentinel · Sysmon |
-| **Network & Offensive Security** | Wireshark · Burp Suite · OWASP ZAP · Nmap · Metasploit · SQLmap · Gobuster · Nikto · tcpdump |
-| **Detection & Threat Intel** | MITRE ATT&CK · Sigma Rules · VirusTotal · AbuseIPDB · Windows Event Viewer |
-| **Cryptography** | ML-KEM · ML-DSA · X25519 · AES-256-GCM |
-| **Scripting & Development** | Python · Bash · PowerShell · SQL · REST APIs · HTML/CSS |
-| **Platforms** | Kali Linux · Ubuntu · Windows · Docker · Git & GitHub · FastAPI · VirtualBox |
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,bash,powershell,sql,html,css&theme=dark&perline=6" alt="Languages"/>
 <br/>
-<img src="https://skillicons.dev/icons?i=kali,ubuntu,windows,docker,git,github,fastapi&theme=dark&perline=7" alt="Platforms"/>
 
-</div>
+<!-- SECURITY DOMAINS -->
 
-## ./activity
+<p align="center">
+<strong>🛡️ WHAT I DO</strong>
+</p>
+
+<hr/>
+
+<p><strong>🔍 Threat Detection & Hunting</strong></p>
+
+Security event analysis, detection rules, threat hunting, log correlation and MITRE ATT&CK mapping.
+
+<p><strong>📧 Incident Investigation</strong></p>
+
+Phishing analysis, IOC extraction, email forensics, threat intelligence enrichment and investigation reporting.
+
+<p><strong>⚙️ Security Automation</strong></p>
+
+Developing Python-based security tools to automate repetitive investigation and security assessment workflows.
+
+<p><strong>🌐 Vulnerability Assessment</strong></p>
+
+Web application security testing, network analysis, vulnerability identification and defensive security experiments.
+
+<p><strong>🔐 Post-Quantum Cryptography</strong></p>
+
+Exploring quantum-resistant cryptographic algorithms and secure communication architectures.
+
+<p><strong>🧪 Digital Forensics</strong></p>
+
+Evidence extraction, integrity verification and structured forensic investigation workflows.
+
+<br/>
 
 <div align="center">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+</div>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=yogeshscore442&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00e676&icon_color=00e676&text_color=c9d1d9" alt="GitHub Stats"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yogeshscore442&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=00e676&text_color=c9d1d9" alt="Top Languages"/>
+<!-- FEATURED PROJECTS -->
 
-<img width="70%" src="https://streak-stats.demolab.com?user=yogeshscore442&hide_border=true&background=0d1117&ring=00e676&fire=00e676&currStreakLabel=00e676&currStreakNum=c9d1d9&sideLabels=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="Contribution Streak"/>
+<p align="center">
+<strong>🚀 FEATURED CYBERSECURITY PROJECTS</strong>
+</p>
+
+<hr/>
+
+<p align="center">
+Building practical security solutions across detection engineering, cryptography, network defense and security automation.
+</p>
+
+<!-- PROJECT 1 -->
+
+<p><strong>🛡️ ThreatHunt-X</strong></p>
+
+**Automated Threat Hunting & Detection Engineering**
+
+Windows telemetry analysis, Sigma-based detection, threat hunting, MITRE ATT&CK mapping and investigation reporting.
+
+<p>
+<img src="https://img.shields.io/badge/SOC-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Detection_Engineering-00C896?style=flat-square"/>
+<img src="https://img.shields.io/badge/Sigma-8B5CF6?style=flat-square"/>
+</p>
+
+<a href="https://github.com/yogeshscore442/Automated-Threat-Hunting-and-Detection-Engineering">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<hr/>
+
+<!-- PROJECT 2 -->
+
+<p><strong>🔐 QUANT | PQC</strong></p>
+
+**Post-Quantum Secure Communication Platform**
+
+Hybrid X25519 and ML-KEM key exchange, ML-DSA signatures and AES-256-GCM encryption for chat, email and files.
+
+<p>
+<img src="https://img.shields.io/badge/Post_Quantum_Cryptography-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/Encryption-0891B2?style=flat-square"/>
+</p>
+
+<a href="https://github.com/yogeshscore442/PreFinal_PQC">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<hr/>
+
+<!-- PROJECT 3 -->
+
+<p><strong>⚔️ PREVENT-X</strong></p>
+
+**Autonomous Virtual Patching & Network Defense**
+
+Defensive security platform for virtual patching, attack surface analysis, traffic monitoring and automated validation.
+
+<p>
+<img src="https://img.shields.io/badge/Network_Defense-00C896?style=flat-square"/>
+<img src="https://img.shields.io/badge/Virtual_Patching-FF6633?style=flat-square"/>
+</p>
+
+<a href="https://github.com/yogeshscore442/Prevent-X">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<hr/>
+
+<!-- PROJECT 4 -->
+
+<p><strong>📧 PhishScope SOC</strong></p>
+
+**Automated Email Investigation & IOC Analysis**
+
+Email header analysis, SPF/DKIM/DMARC validation, URL and attachment inspection, and threat intelligence enrichment.
+
+<p>
+<img src="https://img.shields.io/badge/DFIR-394EFF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Threat_Intelligence-00C896?style=flat-square"/>
+</p>
+
+<a href="https://github.com/yogeshscore442/Email_investigation_automation">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<hr/>
+
+<!-- PROJECT 5 -->
+
+<p><strong>🔍 Aegis-PenTest</strong></p>
+
+**Automated Vulnerability & Compliance Platform**
+
+Reconnaissance, OWASP Top 10 checks, vulnerability correlation and compliance analysis.
+
+<p>
+<img src="https://img.shields.io/badge/VAPT-FF6633?style=flat-square"/>
+<img src="https://img.shields.io/badge/Security_Automation-8B5CF6?style=flat-square"/>
+</p>
+
+<a href="https://github.com/yogeshscore442/Aegis-PenTest">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<hr/>
+
+<!-- PROJECT 6 -->
+
+<p><strong>🧪 ForensicVault</strong></p>
+
+**Multi-Vendor DVR/NVR Forensic Analysis**
+
+Digital forensics toolkit supporting DVR/NVR evidence extraction, integrity verification and structured forensic workflows.
+
+<p>
+<img src="https://img.shields.io/badge/Digital_Forensics-0078D4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Evidence_Integrity-00C896?style=for-the-badge"/>
+</p>
+
+<a href="https://github.com/yogeshscore442/Multi-Vendor-DVR-NVR-Forensic-Analysis-Tool">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<p align="center">
+<a href="https://yogesh-ms-portfolio.pages.dev/">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_MY_PROJECTS-0891B2?style=for-the-badge&logo=cloudflare&logoColor=white"/>
+</a>
+</p>
+
+<div align="center">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+</div>
+
+<!-- TECHNICAL ARSENAL -->
+
+<p align="center">
+<strong>⚡ TECHNICAL ARSENAL</strong>
+</p>
+
+<hr/>
+
+<p align="center">
+<img src="https://img.shields.io/badge/SECURITY-OPERATIONS-00B4D8?style=for-the-badge&labelColor=0B1120"/>
+<img src="https://img.shields.io/badge/THREAT-DETECTION-00C896?style=for-the-badge&labelColor=0B1120"/>
+<img src="https://img.shields.io/badge/SECURITY-AUTOMATION-8B5CF6?style=for-the-badge&labelColor=0B1120"/>
+</p>
+
+<p align="center">
+<strong>🛡️ SOC & SIEM</strong>
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Wazuh-005571?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Sysmon-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
+</p>
+
+<p align="center">
+<strong>🔍 Network Security & Pentesting</strong>
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
+<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
+<img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white"/>
+<img src="https://img.shields.io/badge/Nmap-1679A7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SQLmap-B22222?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Gobuster-00A98F?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Nikto-6D28D9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/tcpdump-333333?style=for-the-badge"/>
+</p>
+
+<p align="center">
+<strong>🧪 Threat Intelligence & Detection</strong>
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/MITRE_ATT%26CK-ED1C24?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Sigma_Rules-6C3FC5?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/VirusTotal-394EFF?style=for-the-badge&logo=virustotal&logoColor=white"/>
+<img src="https://img.shields.io/badge/AbuseIPDB-1F2937?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Windows_Event_Viewer-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
+</p>
+
+<p align="center">
+<strong>🔐 Cryptography & Secure Communication</strong>
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/ML--KEM-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ML--DSA-6D28D9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AES--256--GCM-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/X25519-00C896?style=for-the-badge"/>
+</p>
+
+<p align="center">
+<strong>💻 Programming & Scripting</strong>
+</p>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,bash,powershell,html,css&theme=dark&perline=5"/>
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge"/>
+</p>
+
+<p align="center">
+<strong>🐧 Platforms & Development</strong>
+</p>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=kali,ubuntu,windows,git,github,docker,fastapi&theme=dark&perline=4"/>
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white"/>
+</p>
+
+<br/>
+
+<div align="center">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+</div>
+
+<!-- GITHUB ANALYTICS -->
+
+<p align="center">
+<strong>📊 GITHUB ANALYTICS</strong>
+</p>
+
+<hr/>
+
+<p align="center">
+Tracking my development journey and continuous learning in cybersecurity.
+</p>
+
+<p align="center">
+<img width="450" src="https://github-readme-stats.vercel.app/api?username=yogeshscore442&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=00D9FF&icon_color=00C896&text_color=FFFFFF" alt="GitHub Stats"/>
+</p>
+
+<p align="center">
+<img width="450" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yogeshscore442&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=00D9FF&text_color=FFFFFF" alt="Most Used Languages"/>
+</p>
+
+<p align="center">
+<strong>🔥 Contribution Streak</strong>
+</p>
+
+<p align="center">
+<img width="500" src="https://streak-stats.demolab.com?user=yogeshscore442&theme=tokyonight&hide_border=true&background=0B1120&ring=00D9FF&fire=00C896&currStreakLabel=00D9FF" alt="Contribution Streak"/>
+</p>
+
+<p align="center">
+<a href="https://github.com/yogeshscore442#contribution-activity">
+<img src="https://img.shields.io/badge/CONTRIBUTION_ACTIVITY-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://github.com/yogeshscore442?tab=achievements">
+<img src="https://img.shields.io/badge/GITHUB_ACHIEVEMENTS-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+<br/>
+
+<!-- CONTRIBUTION SNAKE -->
+
+<p align="center">
+<strong>🐍 CONTRIBUTION SNAKE</strong>
+</p>
+
+<hr/>
+
+<p align="center">
+Every contribution is a step toward building a more secure digital world.
+</p>
+
+<div align="center">
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yogeshscore442/yogeshscore442/output/github-snake-dark.svg"/>
@@ -110,22 +396,57 @@ Six end-to-end security tools I've designed and built — each one solves a real
 
 </div>
 
-## ./contact
+<br/>
+
+<div align="center">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+</div>
+
+<!-- CONNECT WITH ME -->
+
+<p align="center">
+<strong>🤝 CONNECT WITH ME</strong>
+</p>
+
+<hr/>
+
+<p align="center">
+Open to cybersecurity opportunities, professional networking and security research collaborations.
+</p>
 
 <div align="center">
 
-Open to **SOC analyst / cybersecurity analyst roles**, internships and security research collaborations — reach out on LinkedIn or through my portfolio.
+<img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=0891B2&center=true&vCenter=true&width=650&lines=Let's+Connect+and+Collaborate;Build.+Secure.+Innovate.;Open+to+Cybersecurity+Opportunities"/>
+
+<p>
+<a href="https://www.linkedin.com/in/yogesh-m-s-544374294/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://www.instagram.com/__y_o_g_e_s_h____/">
+<img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+<a href="https://github.com/yogeshscore442">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://yogesh-ms-portfolio.pages.dev/">
+<img src="https://img.shields.io/badge/PORTFOLIO-0891B2?style=for-the-badge&logo=cloudflare&logoColor=white"/>
+</a>
+</p>
+
+<br/>
+
+<p>
+<strong>👁️ Profile Visitors</strong>
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=yogeshscore442&label=PROFILE+VIEWS&color=0891B2&style=for-the-badge"/>
 
 <br/><br/>
 
-<i>detect the threat → understand the attack → defend the system</i>
+<strong>Detect the Threat. Understand the Attack. Defend the System.</strong>
 
 </div>
 
-<!-- footer -->
+<!-- FOOTER -->
 
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00e676,55:0f3d23,100:0d1117&height=90&section=footer&animation=fadeIn" alt="footer"/>
-
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00E676,50:0B1120,100:0B1120&height=120&section=footer&animation=fadeIn"/>
