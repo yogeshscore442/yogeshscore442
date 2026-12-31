@@ -1,5 +1,3 @@
-<!-- HEADER -->
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:123A55,100:00B4D8&height=210&section=header&text=YOGESH%20M%20S&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=CYBERSECURITY%20%7C%20DETECT%20%7C%20INVESTIGATE%20%7C%20DEFEND&descAlignY=60&descSize=15"/>
